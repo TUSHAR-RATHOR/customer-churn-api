@@ -1,3 +1,8 @@
+## Live Demo
+- **API Base URL:** `https://customer-churn-api-vkp1.onrender.com`
+- **Interactive Swagger Docs:** [https://customer-churn-api-vkp1.onrender.com/docs](https://customer-churn-api-vkp1.onrender.com/docs)
+- **Health Check:** [https://customer-churn-api-vkp1.onrender.com/health](https://customer-churn-api-vkp1.onrender.com/health)
+
 # Customer Churn Predictor API
 
 A production-style Machine Learning API that predicts whether a telecom customer is likely to churn, built with **Scikit-Learn**, **FastAPI**, and **pytest**.
